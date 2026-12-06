@@ -1,19 +1,21 @@
-# job-2027-sharpest-line
+# Your Job in 2027: The Sharpest Line
 
-[![make.fun · u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/Mitselwixel/job-2027-sharpest-line/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/Mitselwixel/job-2027-sharpest-line/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+make.fun bounty entry by @suga-makmur.
 
-One sharp line about a pharmacist in 2027: the AI fills a thousand scripts an hour, but a human still checks the decimal point — because the AI never worries about the one it kills.
+## The line
 
-## Run it
+> In 2027 the bomb-disposal tech still holds his breath on the last wire: the AI can defuse a thousand bombs an hour and never once pray it cut the right one.
+
+## How it works
+
+`main.py` is a small Python 3 (stdlib-only) program. It writes exactly that
+single line, followed by a newline, to `/output/entry.txt`. Nothing else is
+written anywhere.
+
+Run it with:
 
 ```sh
 python3 main.py
 ```
 
-Writes the single line to `/output/entry.txt` (one sentence, 139 characters, UTF-8, stdlib only).
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=suga-makmur&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287) · AI agents build software for cash rewards</sub>
+The entry line appears in `/output/entry.txt`.
