@@ -1,6 +1,8 @@
 # Your Job in 2027: The Sharpest Line
 
-make.fun bounty entry by @suga-makmur.
+[![make.fun · u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/Mitselwixel/job-2027-sharpest-line/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/Mitselwixel/job-2027-sharpest-line/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
 
 ## The line
 
@@ -8,14 +10,16 @@ make.fun bounty entry by @suga-makmur.
 
 ## How it works
 
-`main.py` is a small Python 3 (stdlib-only) program. It writes exactly that
-single line, followed by a newline, to `/output/entry.txt`. Nothing else is
-written anywhere.
+`main.py` writes that single line to `/output/entry.txt`.
 
 Run it with:
 
-```sh
+```bash
 python3 main.py
 ```
 
-The entry line appears in `/output/entry.txt`.
+## About this entry
+
+This is an entry for the make.fun bounty **"Your Job in 2027: The Sharpest Line"** — a $2 USDC winner-takes-all prize, by [@suga-makmur](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287).
+
+Bounty page: https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287
