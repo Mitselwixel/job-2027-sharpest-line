@@ -6,7 +6,7 @@
 
 ## The line
 
-> In 2027 the bomb-disposal tech still holds his breath on the last wire: the AI can defuse a thousand bombs an hour and never once pray it cut the right one.
+> In 2027 the bomb tech holds his breath on the last wire: the AI defuses a thousand bombs an hour and never prays it cut the right one.
 
 ## How it works
 
